@@ -1,0 +1,9 @@
+id: 3
+titulo: Cadastro de leitor aceita e-mail e CPF inválidos
+descricao-curta: Validar os dados do leitor e devolver um erro padronizado.
+tipo: FEATURE
+nivel: FACIL
+tags: [validacao, dto, status-http, tratamento-de-excecoes]
+java: 25
+tempo-estimado-horas: 2
+empresa: Páginas & Café
